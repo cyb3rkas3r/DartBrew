@@ -1,11 +1,8 @@
 <p align="center">
-  <img src="docs/icon.png" width="120" alt="Icône DartBrew">
+  <img src="docs/banner.svg" width="100%" alt="DartBrew, la borne de fléchettes dans ta poche">
 </p>
 
-<h1 align="center">DartBrew</h1>
-
-<p align="center"><b>La borne de fléchettes dans ta poche.</b><br>
-Compte les points comme sur une vraie borne de bar : X01, Cricket, Cut Throat, jeux de soirée, équipes et tournois.</p>
+<p align="center">Compte les points comme sur une vraie borne de bar : X01, Cricket, Cut Throat, jeux de soirée, équipes et tournois.</p>
 
 <p align="center">
   <a href="https://github.com/cyb3rkas3r/DartBrew/releases/latest/download/DartBrew.apk"><img src="https://img.shields.io/badge/Android-Télécharger%20l'APK-1f8a4c?style=for-the-badge&logo=android&logoColor=white" alt="Télécharger l'APK Android"></a>
